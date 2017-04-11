@@ -9,3 +9,5 @@ RODES users should provide the following inputs:
 <a href="http://www-users.cs.york.ac.uk/~simos/EvoChecker">evolvable constructs</a> (i.e., ranges for double and integer parameters, and alternative module definitions) that denote the design space of the system under development;
 2) a set of [CSL formulae expressing constraints and objectives](http://www-users.cs.york.ac.uk/~simos/RODES/#rodes), i.e., QoS at-tributes that must be satisfied and optimised, respectively;
 3) a set of configuration parameters for initialising the metaheuristic algorithm and instantiating the sensitivity-aware Pareto dominance relation.
+
+RODES generates a sensitivity-aware Pareto front and a corresponding Pareto-optimal set of continuous-time Markov chains (CTMCs). These Pareto sets can be depicted graphically using MATLAB/Octave scripts included in the tool.
