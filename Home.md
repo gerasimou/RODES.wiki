@@ -1,3 +1,8 @@
 Welcome to the RODES wiki!
 
-![High-level RODES architecture](http://www-users.cs.york.ac.uk/simos/RODEStool/RODES.svg)
+![High-level RODES architecture](http://svg.tutorial.aptico.de/grafik_svg/dummy3.svg)
+
+
+asdasdadasdadad
+
+![RODES](http://www-users.cs.york.ac.uk/simos/RODEStool/architecture.svg)
