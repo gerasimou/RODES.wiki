@@ -5,4 +5,4 @@ Welcome to the RODES wiki!
 
 asdasdadasdadad
 
-![RODES](http://www-users.cs.york.ac.uk/simos/RODEStool/architecture.svg)
+![RODES](https://www-users.cs.york.ac.uk/simos/RODEStool/architecture.svg)
