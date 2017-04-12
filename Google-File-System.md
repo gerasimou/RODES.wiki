@@ -50,6 +50,13 @@ We specify two maximisation objectives (f<sub>1</sub>, f<sub>2</sub>) and one co
 
 We used RODES to generate Pareto-optimal design sets for the Google File system and with tolerances <i>&gamma; &isin; {0.01, 0.02, 0.05}</i> for the evolvable parameters of the pCTMC, and parameters <i>&epsilon;<sub>1</sub> = &epsilon;<sub>2</sub> = &epsilon; &isin; {0, 0.05, 0.1}</i>. 
 
- 
+The figure below shows the Pareto fronts obtained using the "lower bound" definition for the objective functions f<sub>1</sub> (x-axis) and f<sub>2</sub> (y-axis) over candidate designs, and parameters <i>&epsilon;<sub>1</sub> = &epsilon;<sub>2</sub> = &epsilon; &isin; {0, 0.05, 0.1}</i>. 
 
+Boxes represent quality-attribute regions, coloured by sensitivity (red: sensitive, blue: robust). Red-bordered boxes and arrows indicate the sub-optimal robust designs. For each front, we report mean sensitivity and mean volume.    
+
+[[images/gfsParetoFrontGFS.svg]]
+
+The figure below shows the corresponding synthesised sensitivity-aware Pareto-optimal designs set. Rectangles in x-y plane correspond to the continuous parameter regions (cHWF: hardware failure rate; cHWR: hardware repair rate) induced by the tolerance &gamma;. The box heights show the value of the discrete parameter NC. Boxes are coloured by sensitivity.
+
+[[images/gfsParetoSetGFS.svg]]
 
