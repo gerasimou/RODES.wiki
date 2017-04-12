@@ -14,7 +14,7 @@ These parameters reflect the fact that designers can choose from a range of phys
 
 
 ### Parametric CTMC model
-The [GFS model](http://www-users.cs.york.ac.uk/simos/models/GFS/gfs.sm) is encoded in the [PRISM modelling language](http://www.prismmodelchecker.org) extended with [evolve constructs](http://www-users.cs.york.ac.uk/simos/EvoChecker/#evoCheckerLanguage).
+The [GFS model](models/GFS/gfs.sm) is encoded in the [PRISM modelling language](http://www.prismmodelchecker.org) extended with [evolve constructs](http://www-users.cs.york.ac.uk/simos/EvoChecker/#evoCheckerLanguage).
 
 [[images/gfs.png]]
 
