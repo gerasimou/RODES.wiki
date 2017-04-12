@@ -1,7 +1,7 @@
 Google File System
 
 ---
-
+### Description
 The Google File System (GFS) represents the replicated file system used by 
 <a href="http://static.googleusercontent.com/media/research.google.com/en//archive/gfs-sosp2003.pdf" target="_blank">Google’s search engine</a>. GFS partitions files into chunks of equal size, and stores copies of each chunk on multiple chunk servers. A master server monitors the locations of these copies and the chunk servers, replicating the chunks as needed. During normal operation, GFS stores _CMAX_ copies of each chunk. However, as servers fail and are repaired, the number _c_ of copies for a chunk may vary from 0 to CMAX.
 
@@ -12,8 +12,36 @@ To evaluate our design synthesis method, we assume that GFS designers must selec
 
 These parameters reflect the fact that designers can choose from a range of physical servers, can select different levels of service offered by a hardware repair workshop, and can decide a maximum workload for chunk servers. 
 
-The [GFS model](http://www-users.cs.york.ac.uk/simos/models/GFS/gfs.sm) is encoded in the [PRISM modelling language](http://www.prismmodelchecker.org) extended with [evolve constructs](http://www-users.cs.york.ac.uk/simos/EvoChecker/#evoCheckerLanguage).
-![GFS pCTMC](http://www-users.cs.york.ac.uk/simos/RODEStool/gfs.png)
 
-            We formulate a <a href="#problem">pCTMC synthesis problem</a> for <a href="#qualityRequirement">quality requirements</a> given by two maximising 
-            <a href="#objective">objective functions</a> and one <a href="#constraint">constraint</a>: 
+### Parametric CTMC model
+The [GFS model](http://www-users.cs.york.ac.uk/simos/models/GFS/gfs.sm) is encoded in the [PRISM modelling language](http://www.prismmodelchecker.org) extended with [evolve constructs](http://www-users.cs.york.ac.uk/simos/EvoChecker/#evoCheckerLanguage).
+
+[[images/gfs.png]]
+
+### Objectives and Constraints
+We specify two maximisation objectives (f<sub>1</sub>, f<sub>2</sub>) and one constraint (c<sub>1</sub>):
+<table>
+<tr>
+    <th>ID</th>
+    <th>Description</th>
+</tr>
+              <tr>
+                <td><strong>f<sub>1</sub></strong></td>
+                <td>&phi;<sub>1</sub>1 = &not;SL1 &#85;[10,60] SL1, where SL1 = M_up &and; c &gt; 0 holds in states where service level 1 (master up and at 
+                    least one chunk copy available) is provided</td>
+              </tr>
+              <tr>
+                <td><strong>f<sub>2</sub></strong></td>
+                <td>&phi;<sub>2</sub> = C&le;60, where a reward of 1 is assigned to the states where the number of running chunk servers is at least 0.5M.</td>
+              </tr>
+              <tr>
+              <tr>
+                 <td> <strong>c<sub>1</sub></strong></td>
+                 <td>&psi;<sub>1</sub> = C&leq;60 with threshold  ~<sub>1</sub> r<sub>1</sub> ≡ '&le; 5', where a transition reward of 1 is assigned to each 
+                     chunk replication transition.
+                  </td>  
+              </tr>
+            </table>
+
+
+
