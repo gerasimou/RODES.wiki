@@ -54,9 +54,9 @@ The figure below shows the Pareto fronts obtained using the "lower bound" defini
 
 Boxes represent quality-attribute regions, coloured by sensitivity (red: sensitive, blue: robust). Red-bordered boxes and arrows indicate the sub-optimal robust designs. For each front, we report mean sensitivity and mean volume.    
 
-[[images/gfsParetoFrontGFS.svg]]
+[[images/paretoFrontGFS.png]]
 
 The figure below shows the corresponding synthesised sensitivity-aware Pareto-optimal designs set. Rectangles in x-y plane correspond to the continuous parameter regions (cHWF: hardware failure rate; cHWR: hardware repair rate) induced by the tolerance &gamma;. The box heights show the value of the discrete parameter NC. Boxes are coloured by sensitivity.
 
-[[images/gfsParetoSetGFS.svg]]
+[[images/paretoSetGFS.png]]
 
