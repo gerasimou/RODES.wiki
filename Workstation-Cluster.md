@@ -17,23 +17,22 @@ We specify two maximisation objectives (f<sub>1</sub>, f<sub>2</sub>) and one co
     <th>ID</th>
     <th>Description</th>
 </tr>
-              <tr>
-                <td><strong>f<sub>1</sub></strong></td>
-                <td>&phi;<sub>1</sub>1 = &not;SL1 &#85;[10,60] SL1, where SL1 = M_up &and; c &gt; 0 holds in states where service level 1 (master up and at 
-                    least one chunk copy available) is provided</td>
-              </tr>
-              <tr>
-                <td><strong>f<sub>2</sub></strong></td>
-                <td>&phi;<sub>2</sub> = C&le;60, where a reward of 1 is assigned to the states where the number of running chunk servers is at least 0.5M.</td>
-              </tr>
-              <tr>
-              <tr>
-                 <td> <strong>c<sub>1</sub></strong></td>
-                 <td>&psi;<sub>1</sub> = C&leq;60 with threshold  ~<sub>1</sub> r<sub>1</sub> ≡ '&le; 5', where a transition reward of 1 is assigned to each 
-                     chunk replication transition.
-                  </td>  
-              </tr>
-            </table>
+<tr>
+   <td><strong>f<sub>1</sub></strong></td>
+   <td>&phi;<sub>1</sub> = &not;premium &#85;[20,100] premium, where premium denotes a system service where at least 1.25N workstations are connected and operating
+   </td>
+</tr>
+<tr>
+     <td><strong>f<sub>2</sub></strong></td>
+     <td>&phi;<sub>2</sub> = C&le;100, where the reward 1 is assigned only to the states where the number of operation clusters is between 1.2N and1.6N.
+     </tr>
+<tr>
+    <td> <strong>c<sub>1</sub></strong></td>
+    <td>&psi;<sub>1</sub> = C&leq;100 with threshold  ~<sub>1</sub> r<sub>1</sub> ≡ '&le; 80', where transition rewards are associated with repair actions of the workstations, switches and backbone.
+     </td> 
+</tr>
+</table>                    
+
 
 
 
