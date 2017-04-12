@@ -13,7 +13,8 @@ To evaluate our design synthesis method, we assume that GFS designers must selec
 These parameters reflect the fact that designers can choose from a range of physical servers, can select different levels of service offered by a hardware repair workshop, and can decide a maximum workload for chunk servers. 
 
 The [GFS model](http://www-users.cs.york.ac.uk/simos/models/GFS/gfs.sm) is encoded in the [PRISM modelling language](http://www.prismmodelchecker.org) extended with [evolve constructs](http://www-users.cs.york.ac.uk/simos/EvoChecker/#evoCheckerLanguage).
-![GFS pCTMC](http://www-users.cs.york.ac.uk/simos/RODEStool/gfs.png)
+[[images/gfs.png]]
+
 
             We formulate a <a href="#problem">pCTMC synthesis problem</a> for <a href="#qualityRequirement">quality requirements</a> given by two maximising 
             <a href="#objective">objective functions</a> and one <a href="#constraint">constraint</a>: 
