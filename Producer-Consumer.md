@@ -48,7 +48,7 @@ We used RODES to generate Pareto-optimal design sets for the Producer-Consumer s
 The figure below shows the sensitivity-aware Pareto fronts (top) for the producer-consumer model, and corresponding synthesised Pareto-optimal designs (bottom). Boxes represent quality-attribute regions, coloured by sensitivity (yellow: sensitive, blue: robust). Red-bordered boxes indicate sub-optimal robust designs. Designs are compared based on the worst- case quality attribute value (i.e. lower-left corner of each box).
 
 
-[[images/paretoFrontBuffer.png|width=800px]]
+[[images/paretoBuffer.png|width=800px]]
 
-[[images/paretoSetBuffer.png]]
+<!--[[images/paretoSetBuffer.png]]-->
 
