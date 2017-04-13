@@ -6,7 +6,7 @@ We extend the CTMC models of a [cluster availability management system](https://
 ### Parametric CTMC model
 The [WC pCTMC model](models/Cluster/cluster.sm) is encoded in the [PRISM modelling language](http://www.prismmodelchecker.org) extended with [evolve constructs](http://www-users.cs.york.ac.uk/simos/EvoChecker/#evoCheckerLanguage).
 
-[[images/cluster.png]]
+[[images/cluster.png | height=1000px]]
 
 ### Objectives and Constraints
 We specify two maximisation objectives (f<sub>1</sub>, f<sub>2</sub>) and one constraint (c<sub>1</sub>):
